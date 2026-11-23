@@ -16,7 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
-    private static final String urlMasini = "";
+    private static final String urlMasini = "https://www.jsonkeeper.com/b/MNLYK";
     private ListView lvMasini;
     private List<Masina> masini = new ArrayList<>();
 
@@ -34,7 +34,7 @@ public class MainActivity extends AppCompatActivity {
         initComponente();
         masini.add(new Masina("serie123", 100, "Renault"));
         masini.add(new Masina("serie456", 200, "Ford"));
-        //incarcareMasiniDinRetea();
+        incarcareMasiniDinRetea();
     }
 
     private void incarcareMasiniDinRetea() {
